@@ -2,7 +2,7 @@
 const root = document.getElementById('root');
 let url;
 try {
-  const response = await fetch('/pomelo/portfolio-launch.js.gz?v=20261227');
+  const response = await fetch('/pomelo/portfolio-launch.js.gz?v=20261227-2');
   if (!response.ok) throw new Error('Portfolio animation could not be loaded');
   const source = await response.blob();
   const decompressed = await new Response(source.stream().pipeThrough(new DecompressionStream('gzip'))).blob();
@@ -21,7 +21,7 @@ try {
   role.textContent='QA Engineer · Test Automation · AI Quality';
   const cv = document.createElement('a');
   cv.className='btn primary';
-  cv.href='/resume.pdf?v=20261227';
+  cv.href='/resume.pdf?v=20261227-2';
   cv.textContent='Download CV (PDF)';
   panel.append(title,role,cv);
   main.append(panel); root.replaceChildren(main);
