@@ -16,49 +16,49 @@ export const aboutData = {
 };
 
 export const experienceData = [
-{
-  "company": "Independent",
-  "role": "Independent AI Quality Consultant & Founder",
-  "period": "Aug 2025 – Present",
-  "employment": "Full-time",
-  "location": "Australia · Remote",
-  "points": [
-    "Built a multi-agent adversarial framework (Doer/Adversary/Judge) to detect prompt injections and hallucinations, validating outputs from GPT-4, Claude 3.5 Sonnet, and Llama 3.",
-    "Engineered an AI Agent Validation framework using LLM-as-Judge to establish an AI quality baseline and proactively identify reliability issues before production.",
-    "Architected a mock MCP (Model Context Protocol) server with GitHub Actions CI/CD integration. Public portfolio code demonstrates infrastructure ownership and systems designed to prevent bugs.",
-    "Delivered a fully containerized performance testing suite using Docker and Locust, with enforced p95/SLA thresholds so early-stage teams can validate scalability without dedicated DevOps.",
-    "Partnered directly with developers to integrate testing frameworks into shipping cycles, reducing feedback loops and accelerating release velocity."
-  ]
-},
   {
-    company: "iTech Labs (GLI Subsidiary)",
-    role: "Senior QA Engineer",
-    period: "July 2022 – Aug 2025",
+    company: "Independent portfolio",
+    role: "Software quality, automation and applied AI projects",
+    period: "Aug 2025 – Present",
     points: [
-      "Lead test automation for gaming compliance platform, reducing regression time by 40%",
-      "Implemented CI/CD pipelines with GitHub Actions and Playwright",
-      "Mentored junior QA engineers in automation best practices"
+      "Builds reproducible UI and API automation, model evaluation and data-validation prototypes with documented evidence and limitations.",
+      "Independent engineering work, distinct from commercial employment."
     ]
   },
   {
-    company: "Gaming Labs International, Australia",
-    role: "Test Automation Engineer",
-    period: "Nov 2021 – May 2022",
+    company: "iTech Labs (acquired by GLI in 2025)",
+    role: "Test Analyst / Project Leader; Document Specialist II",
+    period: "2022 – 2025",
     points: [
-      "Designed and maintained cross‑browser test suites using Selenium and Cypress",
-      "Integrated test results into Jira and Slack for real‑time visibility",
-      "Improved test flakiness by 25% through robust waits and retries"
+      "Functional, regression, integration and compliance testing; defect investigation, requirements traceability and certification reporting.",
+      "Coordinated test teams, developers and clients. Transitioned to Document Specialist II in March 2025 through August 2025."
+    ]
+  },
+  {
+    company: "Gaming Laboratories International (GLI Australia)",
+    role: "Test Engineer I",
+    period: "2021 – 2022",
+    points: [
+      "Interpreted software requirements and regulatory standards, executed manual system tests and recorded defects and test evidence."
     ]
   }
 ];
 
 export const skills = {
-  languages: ["JavaScript", "TypeScript", "Python", "Java"],
-  testing: ["Playwright", "Cypress", "Selenium", "Jest", "Postman", "JMeter", "Locust", "OWASP ZAP", "Pact"],
-  ciCd: ["GitHub Actions", "GitLab CI", "Jenkins", "Docker"]
+  languages: ["JavaScript", "Python", "Java", "SQL"],
+  testing: ["Playwright", "pytest", "Selenium", "Postman", "Locust", "JSON Schema"],
+  ciCd: ["GitHub Actions", "Docker", "Git", "Jira"]
 };
 
 export const projectsData = [
+  {
+    title: "Fuel Shift Audit",
+    category: "Supporting · Data quality",
+    description: "Python and SQLite validation across ten paired runs on 100,000 synthetic records. SQLite reduced median runtime by 77.7% with identical exception results, checksums and totals.",
+    note: "Independent synthetic benchmark, not commercial savings.",
+    tech: ["Python", "SQLite", "Visualisation"],
+    repo: "https://github.com/kallurayaankit/fuel-shift-audit"
+  },
   {
     title: "B-Ram",
     category: "Recent work · Local-first workspace",
@@ -80,7 +80,7 @@ export const projectsData = [
     "title": "ReleaseRadar",
     "category": "Flagship · AI QA",
     "description": "A focused regression-testing prototype that exposes gaps in a passing checkout test suite. Freeze assertions, challenge three deliberately seeded bugs, review proposed additions, and rerun unchanged assertions against the corrected build.",
-    "note": "Prepared and imported cases run in the hosted demo. Live test generation requires a configured local server. Scope: one checkout requirement, not release certification.",
+    "note": "Scope: one checkout requirement, not production certification. The hosted demo demonstrates seeded defects and repeatable assertions.",
     "tech": [
       "JavaScript",
       "OpenAI",
@@ -88,7 +88,7 @@ export const projectsData = [
       "GitHub Actions"
     ],
     "repo": "https://github.com/kallurayaankit/release-radar",
-    "demo": "https://releaseradar-sydney-demo.glossychar1.chatgpt.site/",
+    "demo": "https://releaseradar-lime.vercel.app/",
     "demoLabel": "Explore demo",
     "evidence": "https://github.com/kallurayaankit/release-radar#challenge-workflow",
     "evidenceLabel": "Workflow & evidence"
