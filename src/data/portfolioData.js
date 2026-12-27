@@ -1,16 +1,16 @@
 export const heroData = {
   name: "Ankit Kalluraya",
-  role: "AI QA Engineer, AI SDET & AI Engineer",
+  role: "QA Engineer · Test Automation · AI Quality",
   description:
-    "I build automation frameworks, validate AI systems, and ensure quality at scale.",
+    "I help software teams find defects, verify fixes and make results reproducible.",
   contactEmail: "kallurayaankit@gmail.com", // 
 };
 
 export const aboutData = {
   title: "About Me",
   paragraphs: [
-    "I'm a Senior QA Engineer with Multiple years of experience in test automation, CI/CD, and AI quality assurance. I have worked at iTech Labs (GLI Subsidiary) and Gaming Labs International, Australia.",
-    "I'm passionate about bridging the gap between traditional testing and AI-driven quality. I've built test frameworks for web, mobile, and LLM-based applications.",
+    "My background is in regulated software quality at iTech Labs and GLI Australia, with independent work in test automation and AI evaluation.",
+    "I build reproducible test and evaluation tools for web, API and AI systems.",
     "Outside of work, I contribute to open-source and explore AI safety, observability, and MLOps."
   ]
 };
@@ -96,7 +96,7 @@ export const projectsData = [
   {
     "title": "Jev Flight Agent",
     "category": "Adaptation · Browser automation",
-    "description": "A standalone browser agent for natural-language flight searches. Jev selects typed operations and observed DOM targets; a separate language model supplies field text, and Playwright executes the actions. The loop checks stale page state and bounds execution.",
+    "description": "A Windows and UTF-8 adaptation of the upstream Browser Use Jev Flight Agent by Gregor Žunič, with setup and operation documentation. The underlying agent selects typed actions and checks stale page state.",
     "note": "Adaptation of core agent and benchmark work by Gregor Žunič. My verified contributions include documentation, repository housekeeping, and UTF-8 compatibility. Requires API keys and Chrome; a search prototype, not a booking service.",
     "tech": [
       "Python",
@@ -121,7 +121,7 @@ export const projectsData = [
   {
     "title": "Jev Ticket Router",
     "category": "Supporting · Independent AI",
-    "description": "A FastAPI prototype that classifies support tickets by team, urgency, and customer sentiment in a batched Jev call. Department confidence below 0.6 sends the ticket to human review.",
+    "description": "A FastAPI prototype that classifies support tickets by team, urgency and customer sentiment. Low-confidence results include a recommendation for human review.",
     "note": "Requires a TypeSafe API key. Prototype scope; no production-service claim.",
     "tech": [
       "Python",
